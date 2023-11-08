@@ -14,5 +14,5 @@ Run with:
 sudo ./update.sh
 
 Automated with:
-sudo crontab -e
+sudo crontab -e \
 0 2 * * * /home/username/update.sh #Add the following line to run the script daily at 2 AM
