@@ -1,8 +1,6 @@
 Add a job using terminal:
 
 `$ sudo crontab -e` \
-or \
-`$ crontab -e #for current user`
 
 Check the logs with:
 
